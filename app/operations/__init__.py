@@ -1,19 +1,19 @@
-class Operations:
-    @staticmethod
-    def addition(a:float, b:float) -> float:
-        return a + b
+class Operations: # This class contains static methods for basic mathematical operations: addition, subtraction, multiplication, and division. Each method takes two float arguments and returns a float result. The division method also checks for division by zero and raises a ValueError if that occurs.
+    @staticmethod # The @staticmethod decorator indicates that these methods can be called on the class itself, without needing to create an instance of the class. This is appropriate here because these methods don't rely on any instance-specific data; they just perform operations on the input parameters.
+    def addition(a:float, b:float) -> float: # This method takes two float arguments, a and b, and returns their sum as a float. The type hints (a:float, b:float) indicate that the method expects both a and b to be floats, and the return type hint (-> float) indicates that the method will return a float.
+        return a + b # The method simply returns the result of adding a and b together. For example, if you call Operations.addition(5.0, 3.0), it will return 8.0.
 
-    @staticmethod
-    def subtraction(a:float, b:float) -> float:
-        return a - b
+    @staticmethod # The @staticmethod decorator indicates that this method can be called on the class itself, without needing to create an instance of the class. This is appropriate here because this method doesn't rely on any instance-specific data; it just performs an operation on the input parameters.
+    def subtraction(a:float, b:float) -> float: # This method takes two float arguments, a and b, and returns their difference as a float. The type hints (a:float, b:float) indicate that the method expects both a and b to be floats, and the return type hint (-> float) indicates that the method will return a float.
+        return a - b # The method simply returns the result of subtracting b from a. For example, if you call Operations.subtraction(5.0, 3.0), it will return 2.0.
 
-    @staticmethod
-    def multiplication(a:float, b:float) -> float:
-        return a * b
+    @staticmethod # The @staticmethod decorator indicates that this method can be called on the class itself, without needing to create an instance of the class. This is appropriate here because this method doesn't rely on any instance-specific data; it just performs an operation on the input parameters.
+    def multiplication(a:float, b:float) -> float: # This method takes two float arguments, a and b, and returns their product as a float. The type hints (a:float, b:float) indicate that the method expects both a and b to be floats, and the return type hint (-> float) indicates that the method will return a float.
+        return a * b # The method simply returns the result of multiplying a and b together. For example, if you call Operations.multiplication(5.0, 3.0), it will return 15.0.
 
-    @staticmethod
-    def division(a:float, b:float) -> float:
-        if b == 0:
-            raise ValueError("Division by zero is not allowed.")
-        return a / b
+    @staticmethod # The @staticmethod decorator indicates that this method can be called on the class itself, without needing to create an instance of the class. This is appropriate here because this method doesn't rely on any instance-specific data; it just performs an operation on the input parameters.
+    def division(a:float, b:float) -> float: # This method takes two float arguments, a and b, and returns their quotient as a float. The type hints (a:float, b:float) indicate that the method expects both a and b to be floats, and the return type hint (-> float) indicates that the method will return a float. This method also checks for division by zero and raises a ValueError if b is zero.
+        if b == 0: # If the second argument b is zero, we cannot perform division because dividing by zero is undefined in mathematics. In this case, we raise a ValueError with a message indicating that division by zero is not allowed.
+            raise ValueError("Division by zero is not allowed.") # This line raises a ValueError with the message "Division by zero is not allowed." if b is zero. This prevents the program from crashing due to a ZeroDivisionError and allows us to handle this case gracefully in the calling code.
+        return a / b # If b is not zero, we proceed to perform the division operation and return the result. For example, if you call Operations.division(5.0, 2.0), it will return 2.5.
     
